@@ -33,14 +33,14 @@ Science and medical students need a lab coat that is comfortable, well-cut and d
 
 ## Roles & Responsibilities
 
-| Team member | Role |
-| --- | --- |
-- Abdelrahman Gamal: Team Leader, Digital Marketing Specialist
-- Abdelrahman Mohamed: Digital Marketing Specialist
-- Mazen Mohamed: Digital Marketing Specialist
-- Moaaz Magdy: Digital Marketing Specialist
-- Ramy Khaled: Digital Marketing Specialist
-- Enjy Alaa: Digital Marketing Specialist
+| Team Member | Role |
+|---|---|
+| Abdelrahman Gamal | Team Leader, Digital Marketing Specialist |
+| Abdelrahman Mohamed | Digital Marketing Specialist |
+| Mazen Mohamed | Digital Marketing Specialist |
+| Moaaz Magdy | Digital Marketing Specialist |
+| Ramy Khaled | Digital Marketing Specialist |
+| Enjy Alaa | Digital Marketing Specialist |
 ## KPIs (Targets)
 
 The KPIs below are the targets we set for the project. They are goals, not reported results.
