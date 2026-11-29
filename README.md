@@ -1,2 +1,2 @@
 # Balto
-My first project on GitHub.
+Digital marketing project for Balto, a medical lab coat brand-DEPI Digital Marketing Track (2026)
