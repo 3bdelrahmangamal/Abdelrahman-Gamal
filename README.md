@@ -24,12 +24,13 @@ Science and medical students need a lab coat that is comfortable, well-cut and d
 ## Work Plan
 
 | Phase | Weeks | What we do |
-| --- | --- | --- |
-| 1. Research | Week 1 | Brand situation analysis, competitor review, audience definition, channel audit |
-| 2. Strategy | Week 2 | Positioning and message, content pillars, content calendar, funnel from reach to order |
-| 3. Content production | Weeks 3–4 | Product photography, post and carousel design, pocket-print designs, captions |
-| 4. Launch | Week 5 | Organic publishing on Instagram and Facebook, website order flow, paid Meta campaign |
-| 5. Measure and optimize | Week 6 | Review of Insights and Meta Business Suite results, budget and content adjustments, final report |
+|---|---|---|
+| 1. Situation | Week 1 | Brand situation analysis, competitor review, audience definition, channel audit |
+| 2. Objectives | Week 2 | SMART targets for sales, reach and engagement |
+| 3. Strategy | Week 2 | Segmentation, targeting, positioning and message, funnel from reach to order |
+| 4. Tactics | Weeks 3-4 | Product photography, post and carousel design, content calendar, captions |
+| 5. Action | Week 5 | Organic publishing on Instagram and Facebook, team roles and schedule |
+| 6. Control | Week 6 | KPI tracking, performance review, reporting and adjustments |
 
 ## Roles & Responsibilities
 
