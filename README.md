@@ -35,13 +35,12 @@ Science and medical students need a lab coat that is comfortable, well-cut and d
 
 | Team member | Role |
 | --- | --- |
-| Abdelrahman Gamal | Team lead · Digital Marketing Specialist (strategy, plan, delivery) |
-| Abdelrahman Mohamed | Content and copywriting |
-| Mazen Mohamed | Social media management and publishing |
-| Moaaz Magdy | Graphic design |
-| Ramy Khaled | Paid advertising (Meta Ads) |
-| Enjy Alaa | Analytics and reporting |
-
+- Abdelrahman Gamal: Team Leader, Digital Marketing Specialist
+- Abdelrahman Mohamed: Digital Marketing Specialist
+- Mazen Mohamed: Digital Marketing Specialist
+- Moaaz Magdy: Digital Marketing Specialist
+- Ramy Khaled: Digital Marketing Specialist
+- Enjy Alaa: Digital Marketing Specialist
 ## KPIs (Targets)
 
 The KPIs below are the targets we set for the project. They are goals, not reported results.
@@ -61,8 +60,11 @@ The KPIs below are the targets we set for the project. They are goals, not repor
 
 - Project showcase infographic: [balto-depi-infographic.png](balto-depi-infographic.png)
 - Full project files (designs, content plan, campaign material): [Google Drive folder](https://drive.google.com/drive/folders/1wvspoA77TH2p3TA69YtrSyn9nizIkpS3)
-- 
+  
 ## Brand Channels
-
-- Instagram: [@balto.egy](https://www.instagram.com/balto.egy/)
+- Instagram: [@balto.egy](https://www.instagram.com/balto.egy)
+- Facebook: [balto.egy](https://www.facebook.com/balto.egy)
+- TikTok: [@balto.egy1](https://www.tiktok.com/@balto.egy1)
+- WhatsApp: [01092310769](https://wa.me/201092310769)
+- Website: [balto-egy.wuiltstore.com](https://balto-egy.wuiltstore.com/ar)
 - Linktree: [linktr.ee/baltoegy](https://linktr.ee/baltoegy)
