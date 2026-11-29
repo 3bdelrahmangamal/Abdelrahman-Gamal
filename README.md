@@ -59,9 +59,9 @@ The KPIs below are the targets we set for the project. They are goals, not repor
 
 ## Project Files
 
-- Project showcase infographic: [`assets/balto-depi-infographic.png`](balto-depi-infographic.png)
-- Full project files (designs, content plan, campaign material): **[https://drive.google.com/drive/folders/1wvspoA77TH2p3TA69YtrSyn9nizIkpS3]**
-
+- Project showcase infographic: [balto-depi-infographic.png](balto-depi-infographic.png)
+- Full project files (designs, content plan, campaign material): [Google Drive folder](https://drive.google.com/drive/folders/1wvspoA77TH2p3TA69YtrSyn9nizIkpS3)
+- 
 ## Brand Channels
 
 - Instagram: [@balto.egy](https://www.instagram.com/balto.egy/)
