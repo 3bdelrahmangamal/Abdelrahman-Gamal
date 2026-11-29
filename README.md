@@ -60,7 +60,7 @@ The KPIs below are the targets we set for the project. They are goals, not repor
 ## Project Files
 
 - Project showcase infographic: [`assets/balto-depi-infographic.png`](balto-depi-infographic.png)
-- Full project files (designs, content plan, campaign material): **[ADD GOOGLE DRIVE FOLDER LINK HERE]**
+- Full project files (designs, content plan, campaign material): **[https://drive.google.com/drive/folders/1wvspoA77TH2p3TA69YtrSyn9nizIkpS3]**
 
 ## Brand Channels
 
