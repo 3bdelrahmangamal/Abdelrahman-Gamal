@@ -2,7 +2,7 @@
 
 **Digital Egypt Pioneers Initiative (DEPI) · Digital Marketing Track**
 
-![Balto project infographic](assets/balto-depi-infographic.png)
+![Balto project infographic](balto-depi-infographic.png)
 
 ## Project Name
 
@@ -59,7 +59,7 @@ The KPIs below are the targets we set for the project. They are goals, not repor
 
 ## Project Files
 
-- Project showcase infographic: [`assets/balto-depi-infographic.png`](assets/balto-depi-infographic.png)
+- Project showcase infographic: [`assets/balto-depi-infographic.png`](balto-depi-infographic.png)
 - Full project files (designs, content plan, campaign material): **[ADD GOOGLE DRIVE FOLDER LINK HERE]**
 
 ## Brand Channels
